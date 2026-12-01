@@ -1371,9 +1371,10 @@
                     GitHub</a><a class="bo" href="Md_Habibur_Rahman.pdf" download>📄 Download CV</a></div>
         </div>
     </section>
-    <footer>© 2026 Md. Habibur Rahman · Senior Business Analyst · Dhaka, Bangladesh</footer>
+    <footer>© <span id="yr">2026</span> Md. Habibur Rahman · Senior Business Analyst · Dhaka, Bangladesh</footer>
     <script>
         (function () {
+            document.getElementById('yr').textContent = new Date().getFullYear();
             var t = document.querySelectorAll('.ti');
             if ('IntersectionObserver' in window) { var o = new IntersectionObserver(function (e) { e.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('vis'); o.unobserve(x.target) } }) }, { threshold: .15 }); t.forEach(function (x) { o.observe(x) }) } else { t.forEach(function (x) { x.classList.add('vis') }) }
             document.querySelectorAll('.fb').forEach(function (b) { b.addEventListener('click', function () { document.querySelectorAll('.fb').forEach(function (x) { x.classList.remove('on') }); b.classList.add('on'); var f = b.dataset.f; document.querySelectorAll('.pj').forEach(function (c) { c.style.display = (f === 'all' || c.dataset.k === f) ? '' : 'none' }) }) })
