@@ -1122,7 +1122,7 @@
                             <div>📊</div><b>BI &amp; Reporting</b><span>Power BI, SSRS, MIS and KPI reports</span>
                         </div>
                         <div class="ah s">
-                            <div>🗄️</div><b>Data &amp; SQL</b><span>T-SQL, DAX, Power Query, data modeling</span>
+                            <div>🗄️</div><b>Data &amp; SQL</b><span>T-SQL, DAX, Excel, Power Query, data modeling</span>
                         </div>
                     </div>
                 </div>
@@ -1306,11 +1306,11 @@
             </div>
             <div class="tg">
                 <div class="tool e"><i>📊</i><b>Power BI</b></div>
-                <div class="tool v"><i>📗</i><b>Excel</b></div>
                 <div class="tool a"><i>🗄️</i><b>SQL Server</b></div>
                 <div class="tool s"><i>🏭</i><b>SAP S/4HANA</b></div>
                 <div class="tool e"><i>📑</i><b>SSRS</b></div>
                 <div class="tool v"><i>🧮</i><b>DAX</b></div>
+                <div class="tool v"><i>📗</i><b>Excel</b></div>
                 <div class="tool a"><i>🔄</i><b>Power Query</b></div>
                 <div class="tool s"><i>🧩</i><b>ERP Systems</b></div>
             </div>
@@ -1385,7 +1385,7 @@ var $=function(i){return document.getElementById(i)};
 function tags(a){return '<div class="xtg">'+a.split(',').map(function(t){return '<span>'+t+'</span>'}).join('')+'</div>'}
 function pick(box,list,fn){list.forEach(function(x,i){var b=document.createElement('button');b.type='button';b.innerHTML=x;b.onclick=function(){[].forEach.call(box.children,function(c){c.classList.remove('on')});b.classList.add('on');fn(i)};box.appendChild(b)});box.children[0].click()}
 var I=[
-['📊 Reporting','7','Dashboards and reports','Teams need a clear view of operations.','Developed Power BI dashboards and reports for export, freight, forecast, efficiency and production.','Stakeholders can monitor sales, procurement, inventory and production.','Power BI,SSRS,DAX,Power Query'],
+['📊 Reporting','7','Dashboards and reports','Teams need a clear view of operations.','Developed Power BI dashboards and reports for export, freight, forecast, efficiency and production.','Stakeholders can monitor sales, procurement, inventory and production.','Power BI,SSRS,DAX,Excel,Power Query'],
 ['🚀 ERP systems','2','Implementations led','Business needs must become workable system processes.','Lead implementation of Trims & Accessories ERP and Expenses Management System.','Requirements are translated into practical ERP solutions.','ERP,UAT,Deployment'],
 ['🏭 SAP S/4HANA','SD + MM','Core team member','Sales and materials processes needed to run in SAP.','Gathered requirements and maintained master data during implementation.','Supported sales order, delivery, invoicing and inventory coordination.','SAP S/4HANA,SD,MM'],
 ['🗄️ Data quality','SQL','Validated business data','Reports depend on accurate and consistent data.','Extract, transform and validate ERP data; maintain SAP master data.','Better accuracy and consistency for reporting.','SQL Server,T-SQL,Master Data'],
