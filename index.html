@@ -1015,13 +1015,32 @@
             }
         }
         * { font-family: 'Cambria', Georgia, serif !important; }
-    </style>
+    
+.x{--k:#19e3d0;background:#030d1a}.x .eye{color:var(--k)}
+.x button,.x input,.x textarea{color:inherit;background:#071a2c;border:1px solid #173650;border-radius:6px;padding:10px 14px;font-size:14px}
+.x button{cursor:pointer}.x button:focus-visible{outline:2px solid var(--k)}
+.x button.on{border-color:var(--k);color:var(--k)}
+.box{background:#061625;border:1px solid #14455a;border-radius:10px;padding:22px}
+.im{display:grid;grid-template-columns:220px 1fr;gap:16px}.im .tabs{display:grid;gap:8px;align-content:start}.x .tabs button{text-align:left}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.big{color:var(--k);font-size:30px;font-weight:700;text-align:right}.big small{display:block;font-size:12px;color:var(--t2)}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.tri>div{background:#081d30;border-radius:8px;padding:14px;font-size:14px}.tri>div:last-child{border:1px solid var(--k)}.tri b,.how b{display:block;color:var(--k);font-size:13px}
+.xtg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.xtg span{white-space:nowrap;border:1px solid #14556a;color:var(--k);border-radius:5px;padding:3px 10px;font-size:12px}
+.steps{display:flex;justify-content:space-between;margin-bottom:18px;position:relative}.steps:before{content:"";position:absolute;left:8%;right:8%;top:22px;border-top:2px solid #14455a}
+.x .steps button{background:none;border:0;position:relative;padding:0;flex:1}.steps i{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 6px;border-radius:50%;background:#061625;border:1px solid #14556a;font-style:normal}.steps .on i{background:#0b3b45;border-color:var(--k)}
+.how{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:20px}
+.rq{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;margin-top:24px}.rq label{display:block;font-size:13px;margin:14px 0 6px}.chips{display:flex;flex-wrap:wrap;gap:8px}.x .chips .on{background:var(--k);color:#03131c}.x .rq input,.x .rq textarea{width:100%}
+.sum{background:#eef6f5;color:#10222e;border-top:4px solid var(--k);border-radius:8px;padding:20px;align-self:start}.sum div.r{display:grid;grid-template-columns:100px 1fr;border-bottom:1px dashed #bdd;padding:5px 0;font-size:13px;overflow-wrap:anywhere}
+.draft{display:inline-block;color:#b45309;border:2px solid;padding:0 8px;margin:12px 0;transform:rotate(-6deg);font-weight:700}
+.x .sum button{background:#10283a;color:#fff;margin:0 4px 6px 0}.x .sum button.wa{background:#0f7a55}
+.cl{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-top:22px;font-size:14px;color:var(--k)}
+@media(max-width:800px){.im,.tri,.how,.rq{grid-template-columns:1fr}.steps{font-size:11px}}
+</style>
 </head>
 
 <body>
     <nav><span class="logo">HR.</span>
         <div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a
-                href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a
+                href="#impact">Impact</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a
                 href="#contact">Contact</a></div><a class="cta" href="https://linkedin.com/in/hrsobuj" target="_blank"
             rel="noopener">Connect on LinkedIn</a>
     </nav>
@@ -1176,6 +1195,7 @@
             </div>
         </div>
     </section>
+    <section class="sec x" id="impact"><div class="in"><div class="eye">Result</div><h2 class="title">Impact</h2><p class="sub">My work across ERP, reporting and data. Select an area to see the details.</p><div class="im"><div class="tabs" id="it"></div><div class="box" id="ib" aria-live="polite"></div></div></div></section>
     <section class="sec" id="projects">
         <div class="in">
             <div class="eye a">Portfolio</div>
@@ -1248,6 +1268,7 @@
             </div>
         </div>
     </section>
+    <section class="sec x" id="process"><div class="in"><div class="eye">My Process</div><h2 class="title">How I Work</h2><p class="sub">From requirement to support. Select a step to see what I do and what you get.</p><div class="steps" id="st"></div><div class="box how" id="sb" aria-live="polite"></div></div></section>
     <section class="sec alt" id="skills">
         <div class="in">
             <div class="eye s">Expertise</div>
@@ -1344,34 +1365,12 @@
             </div>
         </div>
     </section>
-    <section class="sec alt" id="contact">
-        <div class="in">
-            <div class="eye e">Get in Touch</div>
-            <h2 class="title">Contact Me</h2>
-            <p class="sub">Open to Senior Business Analyst and ERP implementation opportunities.</p>
-            <div class="ct">
-                <div class="ah e">
-                    <div>📧</div><b>Email</b><span><a
-                            href="mailto:sobuj.cse25@gmail.com">sobuj.cse25@gmail.com</a></span>
-                </div>
-                <div class="ah v">
-                    <div>📱</div><b>Phone</b><span><a href="tel:+8801715219461">+880 1715 219461</a></span>
-                </div>
-                <div class="ah s">
-                    <div>📍</div><b>Location</b><span>Dhaka, Bangladesh</span>
-                </div>
-                <div class="ah a">
-                    <div>💼</div><b>Online</b><span><a href="https://linkedin.com/in/hrsobuj" target="_blank"
-                            rel="noopener">LinkedIn</a> · <a href="https://github.com/HRSobuj25" target="_blank"
-                            rel="noopener">GitHub</a></span>
-                </div>
-            </div>
-            <div class="btns"><a class="bg" href="https://linkedin.com/in/hrsobuj" target="_blank" rel="noopener">💼
-                    LinkedIn</a><a class="bo" href="https://github.com/HRSobuj25" target="_blank" rel="noopener">💻
-                    GitHub</a><a class="bo" href="Md_Habibur_Rahman.pdf" download>📄 Download CV</a></div>
-        </div>
-    </section>
-    <footer>© <span id="yr">2026</span> Md. Habibur Rahman · Senior Business Analyst · Dhaka, Bangladesh</footer>
+    <section class="sec x" id="contact"><div class="in"><div class="box"><div class="eye">Get in Touch</div><h2 class="title">Let’s discuss your ERP and BI requirements</h2><p class="sub">Share a brief requirement, or contact me about opportunities and collaboration.</p>
+<div class="rq"><div><label>Area of requirement</label><div class="chips" id="ar"></div><div class="chips" id="sub" style="margin-top:8px"></div><label>Priority</label><div class="chips" id="pr"></div>
+<label for="nm">Name and organization</label><input id="nm" placeholder="Your name, company"><label for="dt">Requirement details</label><textarea id="dt" rows="5" placeholder="For example: ERP module support, Power BI dashboard or MIS report"></textarea></div>
+<div class="sum"><h3>Requirement Summary</h3><div id="sm"></div><span class="draft">DRAFT</span><div><button class="wa" data-s="wa">WhatsApp</button><button data-s="em">Email</button><button data-s="sms">SMS</button><button data-s="cp">Copy</button></div><small id="nt">Your message opens in the app so you can review it before sending.</small></div></div>
+<div class="cl"><a href="tel:+8801715219461">Call: +880 1715 219461</a><a href="mailto:sobuj.cse25@gmail.com">Email: sobuj.cse25@gmail.com</a><span>Based in Dhaka, Bangladesh</span><a href="https://linkedin.com/in/hrsobuj" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/HRSobuj25" target="_blank" rel="noopener">GitHub</a><a href="Md_Habibur_Rahman.pdf" download>Download CV</a><a href="#home">Back to Top ↑</a></div></div></div></section>
+<footer>© <span id="yr">2026</span> Md. Habibur Rahman · Senior Business Analyst · Dhaka, Bangladesh</footer>
     <script>
         (function () {
             document.getElementById('yr').textContent = new Date().getFullYear();
@@ -1380,6 +1379,46 @@
             document.querySelectorAll('.fb').forEach(function (b) { b.addEventListener('click', function () { document.querySelectorAll('.fb').forEach(function (x) { x.classList.remove('on') }); b.classList.add('on'); var f = b.dataset.f; document.querySelectorAll('.pj').forEach(function (c) { c.style.display = (f === 'all' || c.dataset.k === f) ? '' : 'none' }) }) })
         })();
     </script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function tags(a){return '<div class="xtg">'+a.split(',').map(function(t){return '<span>'+t+'</span>'}).join('')+'</div>'}
+function pick(box,list,fn){list.forEach(function(x,i){var b=document.createElement('button');b.type='button';b.innerHTML=x;b.onclick=function(){[].forEach.call(box.children,function(c){c.classList.remove('on')});b.classList.add('on');fn(i)};box.appendChild(b)});box.children[0].click()}
+var I=[
+['📊 Reporting','7','Dashboards and reports','Teams need a clear view of operations.','Developed Power BI dashboards and reports for export, freight, forecast, efficiency and production.','Stakeholders can monitor sales, procurement, inventory and production.','Power BI,SSRS,DAX,Power Query'],
+['🚀 ERP systems','2','Implementations led','Business needs must become workable system processes.','Lead implementation of Trims & Accessories ERP and Expenses Management System.','Requirements are translated into practical ERP solutions.','ERP,UAT,Deployment'],
+['🏭 SAP S/4HANA','SD + MM','Core team member','Sales and materials processes needed to run in SAP.','Gathered requirements and maintained master data during implementation.','Supported sales order, delivery, invoicing and inventory coordination.','SAP S/4HANA,SD,MM'],
+['🗄️ Data quality','SQL','Validated business data','Reports depend on accurate and consistent data.','Extract, transform and validate ERP data; maintain SAP master data.','Better accuracy and consistency for reporting.','SQL Server,T-SQL,Master Data'],
+['🎓 Training and support','UAT','Testing and user support','Users need help adopting system processes.','Coordinate testing, feedback, issue resolution, documentation and end-user training.','Users are supported through implementation.','UAT,Training,Documentation'],
+['💼 Experience','10+','Years in IT, MIS and ERP','Business and technical teams need a shared understanding.','Worked at Orange Trading, Padma Group and Epyllion Group.','Experience from MIS reporting to senior business analysis.','Business Analysis,MIS,ERP']];
+pick($('it'),I.map(function(x){return x[0]}),function(i){var x=I[i];$('ib').innerHTML='<div class="top"><h3>'+x[0]+'</h3><div class="big">'+x[1]+'<small>'+x[2]+'</small></div></div><div class="tri"><div><b>Need</b>'+x[3]+'</div><div><b>Action</b>'+x[4]+'</div><div><b>Result</b>'+x[5]+'</div></div><b>Tools used</b>'+tags(x[6])});
+var S=[
+['🔍','Understand','Gather requirements and study the current business process.','Clear requirement notes.','Requirement Gathering,Stakeholders'],
+['🧭','Map','Map processes and find reporting or operational gaps.','Process map and gap list.','Process Mapping,Gap Analysis'],
+['⚙️','Build','Coordinate development, testing and UAT with technical teams.','A tested ERP solution.','ERP,SQL Server,UAT'],
+['📈','Report','Develop Power BI dashboards and SSRS reports.','Reports that support decisions.','Power BI,SSRS,DAX'],
+['🎧','Support','Support deployment, train users and resolve issues.','Documentation and stable daily use.','Training,Documentation']];
+pick($('st'),S.map(function(x,i){return '<i>'+x[0]+'</i>0'+(i+1)+'<br>'+x[1]}),function(i){var x=S[i];$('sb').innerHTML='<div><b>What I do</b>'+x[2]+'</div><div><b>What you get</b>'+x[3]+'</div><div><b>Tools</b>'+tags(x[4])+'</div>'});
+var A=['ERP Implementation','SAP S/4HANA SD/MM','Power BI &amp; MIS','SQL &amp; SSRS','Career Opportunity'],P=['Normal','Urgent'],area,pri;
+var d=new Date(),ref='REQ-'+d.getFullYear()+('0'+(d.getMonth()+1)).slice(-2)+('0'+d.getDate()).slice(-2)+'-'+Math.floor(100+Math.random()*900);
+function rows(){return [['Ref No.',ref],['To','Md. Habibur Rahman'],['From',$('nm').value.trim()||'Waiting for your name'],['Area',area],['Priority',pri],['Requirement',$('dt').value.trim()||'Waiting for details']]}
+function draw(){var s=$('sm');s.textContent='';if(!area||!pri)return;rows().forEach(function(r){var e=document.createElement('div');e.className='r';r.forEach(function(t){var c=document.createElement('span');c.textContent=t;e.appendChild(c)});s.appendChild(e)})}
+function copy(m,ok){
+function done(y){$('nt').textContent=y?ok:'Copy failed. Please select the summary text and copy it.'}
+function old(){var t=document.createElement('textarea'),y=false;t.value=m;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{y=document.execCommand('copy')}catch(e){}t.remove();done(y)}
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(m).then(function(){done(true)},old);else old()}
+function txt(a){return a.replace('&amp;','&')}
+var M=[['Trims &amp; Accessories ERP','Expenses Management System (EMS)'],['SD (Sales &amp; Distribution)','MM (Materials Management)']];
+function sub(i){var box=$('sub'),base=txt(A[i]);box.textContent='';(M[i]||[]).forEach(function(x){var b=document.createElement('button');b.type='button';b.innerHTML=x;b.onclick=function(){var was=b.classList.contains('on');[].forEach.call(box.children,function(c){c.classList.remove('on')});if(!was)b.classList.add('on');area=was?base:base+' - '+b.textContent;draw()};box.appendChild(b)})}
+pick($('ar'),A,function(i){area=txt(A[i]);sub(i);draw()});pick($('pr'),P,function(i){pri=P[i];draw()});
+$('nm').oninput=$('dt').oninput=draw;
+document.querySelectorAll('[data-s]').forEach(function(b){b.onclick=function(){var m=rows().map(function(r){return r[0]+': '+r[1]}).join('\n'),q=encodeURIComponent(m),s=b.dataset.s;
+if(s==='wa')window.open('https://wa.me/8801715219461?text='+q,'_blank','noopener');
+else if(s==='em')window.open('https://mail.google.com/mail/?view=cm&fs=1&to=sobuj.cse25@gmail.com&su='+encodeURIComponent(area+' - '+ref)+'&body='+q,'_blank','noopener');
+else if(s==='sms'){if(/Android|iPhone|iPad/i.test(navigator.userAgent))location.href='sms:+8801715219461?body='+q;else copy(m,'SMS works on phones. Message copied: send it to +880 1715 219461.')}
+else copy(m,'Copied.')}})
+})();
+</script>
 </body>
 
 </html>
